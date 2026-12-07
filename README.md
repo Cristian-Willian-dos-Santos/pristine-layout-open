@@ -27,8 +27,8 @@ separados, sem se misturar.
 
 ## A ideia
 
-A raiz do Pristine mostra três pastas, inspirada no Windows (`Program Files`) e no macOS (`System`,
-`Users`):
+A raiz do Pristine mostra três pastas, Program Files, System e
+Users:
 
 ```
 /
